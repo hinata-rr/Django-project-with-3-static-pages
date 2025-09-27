@@ -1,0 +1,15 @@
+{% extends "default.html" %}
+{% load static %}
+
+{% block title %}Главная страница{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-lg-8 mx-auto">
+        <p><strong><h1>{{ flatpage.title }}</h1></strong></p>
+        <div class="content-section">
+            <h2><em><b>{{ flatpage.content }}</b></em></h2>
+        </div>
+    </div>
+</div>
+{% endblock %}

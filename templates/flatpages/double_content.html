@@ -1,0 +1,30 @@
+{% extends "default.html" %}
+{% load static %}
+
+{% block title %}Двойной контент{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-lg-10 mx-auto">
+        <h1 class="text-center mb-5">{{ flatpage.title }}</h1>
+
+        <div class="card mb-4">
+            <div class="card-header">
+                <h3>Первый блок</h3>
+            </div>
+            <div class="card-body">
+                <p><span style="text-decoration: underline;"><strong>{{ flatpage.content }}<p><span style="text-decoration: underline;"><strong>
+                </div>
+        </div>
+
+        <div class="card">
+            <div class="card-header bg-secondary text-white">
+                <h3>Второй блок</h3>
+            </div>
+            <div class="card-body">
+                <p><span style="text-decoration: underline;"><strong>{{ flatpage.content }}<p><span style="text-decoration: underline;"><strong>
+                </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
